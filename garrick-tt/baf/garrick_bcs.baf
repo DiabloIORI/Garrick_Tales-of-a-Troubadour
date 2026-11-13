@@ -131,7 +131,7 @@ IF
 THEN
 	RESPONSE #100
 	SetGlobal("gtt#pharesirenes","GLOBAL",3)
-	DisplayStringHead(Myself,~I could watch them furtively... Without being noticed... In the name of art, of course.~)
+	DisplayStringHead(Myself,~我可以偷偷观察他们…… 不会被人察觉…… 当然，是以艺术之名。~)
 END
 
 // remarque après la défaite d'Aec'Letec
